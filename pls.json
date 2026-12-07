@@ -140,6 +140,9 @@
       "*": {}
     },
     "kiloapps": {},
+    "litng": {
+      "*": {}
+    },
     "relumesite": {}
   },
   "al": {
@@ -812,6 +815,7 @@
     "scrapping": {},
     "twmail": {},
     "pvf": {},
+    "hidns": {},
     "csx": {},
     "fantasyleague": {},
     "ec": {},
@@ -2342,6 +2346,7 @@
       }
     },
     "balena-devices": {},
+    "bigscoots-staging": {},
     "boutir": {},
     "bplaced": {},
     "cafjs": {},
@@ -2592,6 +2597,7 @@
     "firebaseapp": {},
     "fldrv": {},
     "framercanvas": {},
+    "framersandbox": {},
     "freebox-os": {},
     "freeboxos": {},
     "freemyip": {},
@@ -2618,7 +2624,6 @@
     "grayjayleagues": {},
     "hatenablog": {},
     "hatenadiary": {},
-    "hercules-app": {},
     "hercules-dev": {},
     "herokuapp": {
       "compute": {
@@ -2660,6 +2665,7 @@
     "la1-plenit": {},
     "us1-plenit": {},
     "webadorsite": {},
+    "kgdrop": {},
     "on-forge": {},
     "on-vapor": {},
     "lpusercontent": {},
@@ -2919,6 +2925,16 @@
     "qualyhqportal": {
       "*": {}
     },
+    "quanticxusercontent": {
+      "aos": {
+        "apps": {}
+      },
+      "qa": {
+        "aos": {
+          "apps": {}
+        }
+      }
+    },
     "qbuser": {},
     "quipelements": {
       "*": {}
@@ -3003,6 +3019,10 @@
     },
     "hk": {},
     "it": {},
+    "vekrunapp": {
+      "preview": {}
+    },
+    "visordeploy": {},
     "deus-canvas": {},
     "vivenushop": {},
     "vultrobjects": {
@@ -3028,7 +3048,11 @@
     "wpenginepowered": {
       "js": {}
     },
+    "myxclade": {
+      "api": {}
+    },
     "xtooldevice": {},
+    "html2site": {},
     "yolasite": {}
   },
   "coop": {},
@@ -3118,7 +3142,8 @@
         "flt": {},
         "usr": {}
       }
-    }
+    },
+    "pdaspace": {}
   },
   "de": {
     "bplaced": {},
@@ -6596,7 +6621,9 @@
     "eliv-cdn": {},
     "eliv-dns": {},
     "mmv": {},
-    "vki": {}
+    "vki": {},
+    "c-om": {},
+    "zzo": {}
   },
   "kw": {
     "com": {},
@@ -6743,7 +6770,6 @@
     "opencloud": {},
     "mybox": {},
     "filegear": {},
-    "xwx": {},
     "hooc": {
       "seprox": {}
     },
@@ -6767,6 +6793,7 @@
     "i234": {},
     "myds": {},
     "synology": {},
+    "xwx": {},
     "transip": {
       "site": {}
     },
@@ -8503,7 +8530,8 @@
     "gov": {},
     "net": {},
     "org": {},
-    "web": {}
+    "web": {},
+    "1sol": {}
   },
   "pl": {
     "com": {},
@@ -9084,7 +9112,8 @@
     "me": {},
     "net": {},
     "org": {},
-    "surveys": {}
+    "surveys": {},
+    "zite": {}
   },
   "sr": {},
   "ss": {
@@ -9833,7 +9862,8 @@
       "gh": {},
       "gl": {}
     },
-    "servername": {}
+    "servername": {},
+    "c-om": {}
   },
   "uy": {
     "com": {},
@@ -10200,6 +10230,7 @@
   "aol": {},
   "apartments": {},
   "app": {
+    "abasthan": {},
     "agilevibes": {},
     "aiven": {},
     "aiwebinfra": {},
@@ -10208,6 +10239,7 @@
       "*": {}
     },
     "blacktops": {},
+    "brainerce": {},
     "brave": {
       "s": {
         "*": {}
@@ -10243,8 +10275,10 @@
     "on-fleek": {},
     "flutterflow": {},
     "sprites": {},
+    "foundable": {},
     "e2b": {},
     "framer": {},
+    "frmr": {},
     "gadget": {},
     "fastedge": {},
     "github": {},
@@ -10267,6 +10301,9 @@
     "lambforge": {},
     "shiptoday": {},
     "loginline": {},
+    "loop32": {
+      "*": {}
+    },
     "lovable": {
       "auth": {}
     },
@@ -10314,15 +10351,24 @@
       }
     },
     "streamlit": {},
+    "mysoftr": {},
     "softr": {},
     "spawnbase": {},
     "staticrun": {},
-    "strw": {},
+    "strw": {
+      "*": {}
+    },
     "telebit": {},
     "typedream": {},
     "vercel": {},
     "wal": {},
     "wasmer": {},
+    "weweb": {
+      "editor-canvas": {},
+      "editor-canvas-dev": {},
+      "production": {},
+      "staging": {}
+    },
     "windsurf": {},
     "base44": {},
     "zeabur": {},
@@ -10964,6 +11010,9 @@
     "host": {
       "*": {}
     },
+    "hercules": {
+      "*": {}
+    },
     "ravendb": {},
     "hstgr": {},
     "hostney": {},
@@ -11213,6 +11262,8 @@
     "codepen": {},
     "deno": {},
     "deno-staging": {},
+    "digicompute": {},
+    "draftbit": {},
     "lp": {
       "api": {},
       "objects": {}
@@ -11331,6 +11382,7 @@
     "erp": {
       "web": {}
     },
+    "threadedstack": {},
     "storage": {
       "t3": {}
     },
@@ -11603,6 +11655,7 @@
     "iserv": {},
     "jele": {},
     "bolt": {},
+    "lifedb": {},
     "voati": {},
     "wp2": {},
     "half": {},
@@ -11877,7 +11930,9 @@
   "nico": {},
   "nike": {},
   "nikon": {},
-  "ninja": {},
+  "ninja": {
+    "dyn": {}
+  },
   "nissan": {},
   "nissay": {},
   "nokia": {},
@@ -11943,15 +11998,20 @@
     "codeberg": {},
     "deuxfleurs": {},
     "mybox": {},
+    "draftbit": {},
+    "flypod": {},
     "ginta": {},
     "heyflow": {},
     "linkyhost": {},
     "mymagic": {},
+    "nanou": {},
     "prvcy": {},
     "omgs": {},
+    "cans": {},
     "rocky": {},
     "solidres": {},
     "statichost": {},
+    "suddn": {},
     "vibekit": {},
     "pdns": {},
     "plesk": {}
@@ -12088,6 +12148,7 @@
       "*": {}
     },
     "canva": {},
+    "ferrite": {},
     "cloud": {},
     "development": {},
     "ravendb": {},
@@ -12118,7 +12179,10 @@
     },
     "vercel": {},
     "sm": {},
-    "wix": {}
+    "wix": {},
+    "xver": {
+      "*": {}
+    }
   },
   "rwe": {},
   "ryukyu": {},
@@ -12195,6 +12259,8 @@
   "singles": {},
   "site": {
     "agental": {},
+    "applippli": {},
+    "artifen": {},
     "square": {},
     "canva": {
       "my": {}
@@ -12211,6 +12277,7 @@
     "piebox": {},
     "caffeine": {},
     "docsflowy": {},
+    "elf": {},
     "fastvps": {},
     "figma": {},
     "figma-gov": {},
@@ -12246,6 +12313,7 @@
       "ams": {},
       "waw": {}
     },
+    "skyscribe": {},
     "sol": {},
     "srht": {},
     "novecore": {},
