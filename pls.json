@@ -9,7 +9,8 @@
     "drr": {},
     "sch": {},
     "feedback": {},
-    "forms": {}
+    "forms": {},
+    "zz": {}
   },
   "ad": {},
   "ae": {
@@ -831,7 +832,10 @@
   },
   "cd": {
     "gov": {},
-    "cc": {}
+    "bot": {},
+    "cc": {},
+    "l": {},
+    "ee": {}
   },
   "cf": {},
   "cg": {},
@@ -2345,6 +2349,9 @@
         "*": {}
       }
     },
+    "awenusercontent": {
+      "frame": {}
+    },
     "balena-devices": {},
     "bigscoots-staging": {},
     "boutir": {},
@@ -2405,6 +2412,7 @@
     },
     "discordsays": {},
     "discordsez": {},
+    "bbroot": {},
     "drayddns": {},
     "dreamhosters": {},
     "durumis": {},
@@ -3885,6 +3893,7 @@
     "bubbleapps": {},
     "cleverapps": {},
     "cloudbeesusercontent": {},
+    "ctfd": {},
     "dappnode": {
       "dyndns": {}
     },
@@ -3908,6 +3917,10 @@
     "gitlab": {},
     "lolipop": {},
     "hasura-app": {},
+    "here": {
+      "is": {}
+    },
+    "here-apps": {},
     "hostyhosting": {},
     "hypernode": {},
     "moonscale": {
@@ -6797,6 +6810,7 @@
     "transip": {
       "site": {}
     },
+    "usercontent": {},
     "nohost": {}
   },
   "mg": {
@@ -8878,7 +8892,8 @@
     "asso": {},
     "com": {},
     "netlib": {},
-    "can": {}
+    "can": {},
+    "var": {}
   },
   "ro": {
     "arts": {},
@@ -9074,6 +9089,9 @@
       "ent": {},
       "eu": {},
       "us": {}
+    },
+    "sbox": {
+      "*": {}
     },
     "surge": {},
     "teleport": {},
@@ -9534,7 +9552,8 @@
     "nimsite": {},
     "oraclegovcloudapps": {
       "*": {}
-    }
+    },
+    "wwxx": {}
   },
   "us": {
     "dni": {},
@@ -10038,6 +10057,7 @@
     "mypets": {}
   },
   "yt": {
+    "int": {},
     "org": {}
   },
   "امارات": {},
@@ -10231,6 +10251,8 @@
   "apartments": {},
   "app": {
     "abasthan": {},
+    "getadri": {},
+    "agent37": {},
     "agilevibes": {},
     "aiven": {},
     "aiwebinfra": {},
@@ -10254,6 +10276,7 @@
     "csb": {
       "preview": {}
     },
+    "codigate": {},
     "convex": {},
     "corespeed": {},
     "crbts": {},
@@ -10279,6 +10302,7 @@
     "e2b": {},
     "framer": {},
     "frmr": {},
+    "thefusebase": {},
     "gadget": {},
     "fastedge": {},
     "github": {},
@@ -10318,6 +10342,7 @@
       "sandbox": {}
     },
     "mythex": {},
+    "neolo": {},
     "netlify": {},
     "ngrok": {},
     "ngrok-free": {},
@@ -10361,6 +10386,10 @@
     "telebit": {},
     "typedream": {},
     "vercel": {},
+    "vesence": {
+      "eu": {},
+      "us": {}
+    },
     "wal": {},
     "wasmer": {},
     "weweb": {
@@ -10910,6 +10939,7 @@
   "brother": {},
   "brussels": {},
   "build": {
+    "frmr": {},
     "shiptoday": {},
     "v0": {},
     "windsurf": {}
@@ -10995,6 +11025,8 @@
       "*": {}
     },
     "convex": {
+      "ap-southeast-2": {},
+      "ca-central-1": {},
       "eu-west-1": {},
       "us-east-1": {}
     },
@@ -11237,6 +11269,7 @@
   "dev": {
     "abyme": {},
     "myaddr": {},
+    "onamp": {},
     "panel": {},
     "bearblog": {},
     "brave": {
@@ -11284,6 +11317,13 @@
     },
     "is-a-good": {},
     "iserv": {},
+    "lancert": {},
+    "smithbox": {
+      "apac": {},
+      "aws": {},
+      "azure": {},
+      "eu": {}
+    },
     "runcontainers": {},
     "localcert": {
       "user": {
@@ -11379,6 +11419,10 @@
         "*": {}
       }
     },
+    "shipo": {},
+    "spaceapp": {
+      "on": {}
+    },
     "erp": {
       "web": {}
     },
@@ -11396,7 +11440,8 @@
       "*": {}
     },
     "hrsn": {},
-    "is-a": {}
+    "is-a": {},
+    "wolkie": {}
   },
   "dhl": {},
   "diamonds": {},
@@ -11688,7 +11733,9 @@
   "inc": {},
   "industries": {},
   "infiniti": {},
-  "ing": {},
+  "ing": {
+    "lumi": {}
+  },
   "ink": {},
   "institute": {},
   "insurance": {},
@@ -11782,6 +11829,7 @@
     "cyon": {},
     "joinmc": {},
     "faable": {},
+    "frmr": {},
     "dweb": {
       "*": {}
     },
@@ -12004,6 +12052,7 @@
     "heyflow": {},
     "linkyhost": {},
     "mymagic": {},
+    "mydoo": {},
     "nanou": {},
     "prvcy": {},
     "omgs": {},
@@ -12012,6 +12061,7 @@
     "solidres": {},
     "statichost": {},
     "suddn": {},
+    "unrent": {},
     "vibekit": {},
     "pdns": {},
     "plesk": {}
@@ -12148,7 +12198,11 @@
       "*": {}
     },
     "canva": {},
+    "agentlab": {
+      "hosting": {}
+    },
     "ferrite": {},
+    "frmr": {},
     "cloud": {},
     "development": {},
     "ravendb": {},
@@ -12156,6 +12210,10 @@
       "iran": {}
     },
     "lovable": {},
+    "mistral": {
+      "apps": {},
+      "cloud": {}
+    },
     "needle": {},
     "build": {
       "*": {}
@@ -12270,6 +12328,8 @@
       "*": {}
     },
     "convex": {
+      "ap-southeast-2": {},
+      "ca-central-1": {},
       "eu-west-1": {},
       "us-east-1": {}
     },
@@ -12446,7 +12506,6 @@
     "myaddr": {}
   },
   "top": {
-    "ntdll": {},
     "wadl": {
       "*": {}
     }
